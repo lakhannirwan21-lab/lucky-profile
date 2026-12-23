@@ -1,0 +1,7 @@
+# SPA fallback — a refresh on a client route (e.g. /lucky) must not 404.
+# API routes, Next.js internals, the owner route and anything with a file
+# extension are passed through untouched.
+/api/*    /api/:splat   200
+/_next/*  /_next/:splat 200
+/lucky    /lucky        200
+/*       /             200
